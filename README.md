@@ -347,7 +347,7 @@ This project is intended for educational and personal development purposes.
 You can add an MIT License if you want to make the project open source under the MIT terms.
 
 👨‍💻 Author
-M.Sriram Sai Eswar
+Sunkavilli sarveswararao
 
 Computer Science & Engineering | AI & ML
 
